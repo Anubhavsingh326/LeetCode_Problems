@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Anubhavsingh326/LeetCode_Problems/tree/master/0031-next-permutation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Anubhavsingh326/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
@@ -17,4 +18,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Anubhavsingh326/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/Anubhavsingh326/LeetCode_Problems/tree/master/0031-next-permutation) |
 <!---LeetCode Topics End-->
