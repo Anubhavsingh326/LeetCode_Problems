@@ -22,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/Anubhavsingh326/LeetCode_Problems/tree/master/0031-next-permutation) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Anubhavsingh326/LeetCode_Problems/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
